@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/srmgpacalc",
+  "branch": "main",
+  "title": "SRM GPA Calculator",
+  "description": "GPA calculator for SRM students: enter credits and grades per subject and get your semester GPA instantly.",
+  "accent": "#1971c2",
+  "app": "https://sairohitp.github.io/srmgpacalc/"
+}
