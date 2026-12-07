@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project</title>
+  <meta name="description" content="">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="owner" href="https://github.com/sairohitp">sairohitp</a>
+      <nav class="links" id="links"></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <h1 id="title">Loading project</h1>
+      <p id="tagline" class="tagline"></p>
+      <div class="actions" id="actions"></div>
+      <div class="langbar" id="langbar" aria-label="Languages"></div>
+      <ul class="langs" id="langs"></ul>
+    </section>
+
+    <div class="layout">
+      <article class="panel readme" id="readme" aria-live="polite">
+        <p class="state">Loading the README.</p>
+      </article>
+
+      <aside class="panel files">
+        <div class="files-head">
+          <h2>Files</h2>
+          <span id="count" class="count"></span>
+        </div>
+        <label class="filter">
+          <span class="sr">Filter files</span>
+          <input id="filter" type="search" placeholder="Filter files (press /)" autocomplete="off">
+        </label>
+        <ul id="tree" class="tree"></ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="wrap foot">Project page generated from this repository by <code>scripts/build_site.py</code>.</footer>
+  <script src="app.js"></script>
+</body>
+</html>
